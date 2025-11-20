@@ -1,0 +1,231 @@
+nav{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a{
+    color: black;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+.links{
+    display: flex;
+    flex-direction: row;
+    gap: 65px;
+    align-items: center;
+}
+
+nav button{
+    background-color: black ;
+    border-radius: 7px;
+    padding: 12px 22px;
+    color: white;
+
+}
+
+.presentation-section{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+h1 {
+    font-size: 96px;
+    font-weight: bold;
+}
+
+.description {
+    font-size: 32px;
+    color: black;
+}
+
+.presentation-section button {
+    background-color: black;
+    color: white;
+    font-size: 30px;
+    padding: 18px 40px;
+    border-radius: 10px;
+}
+
+.presentation-container {
+    background-color: #F4F6F5;
+    border-radius: 60px;
+    padding: 80px 120px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.container {
+    margin: 40px 100px;
+}
+
+.brend-conteiner {
+    background-color: #EBD96B;
+        padding: 40px 100px;
+}
+
+.brend-item {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+h2{
+    font-size: 50px;
+    font-weight: bold;
+    justify-content: space-between;
+    padding-left:  100px;
+}
+
+.girls-images {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding-left: 100px;
+    margin-top: 90px;
+    padding-right: 100px;
+}
+
+h3{
+    font-weight:bolder;
+    font-size: 32px;
+}
+
+h4{
+    color: #7F7F7F;
+    font-size: 24px;
+}
+
+.photos-description{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 16px;
+}
+
+.email-subsribe{
+    background-color: #E5C643;
+    padding: 40px 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.email-description {
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    font-weight: bold;
+}
+
+.email-subsribe button{
+    background-color: black;
+    color: white;
+    font-size: 20px;
+    padding: 10px 15px;
+    border-radius: 10px;
+}
+
+.email-subsribe input {
+    font-size: 20px;
+    padding: 10px 15px;
+    border-radius: 10px;
+    border: none;
+}
+
+.email-block {
+    background-color: white;
+    padding: 5px;
+    border-radius: 10px;
+    width: fit-content;
+}
+
+.email-container {
+    display: flex;
+    justify-content: center;
+}
+
+.favourite{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding-left: 100px;
+    margin-top: 90px;
+    padding-right: 100px;
+}
+
+ .favourite-item{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 16px;
+}
+
+body{
+    margin: 0px;
+    font-family: Arial, sans-serif;
+}
+
+.footer{
+    background-color: #111;
+    color: white;
+    padding: 40px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer-section{
+    width: 22%;
+}
+
+.footer-section h2{
+    margin-bottom: 15px;
+}
+
+.footer-section p{
+    font-size: 14px;
+    color: #ccc;
+}
+
+.footer-section h3{
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+.footer-section a{
+    display: block;
+    color: white;
+    margin-bottom: 8px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.footer-section a:hover{
+    color: white;
+}
+
+.social-icons{
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.icon{
+    width: 32px;
+    height: 32px;
+    background-color: #f1c40f;
+    color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    border-radius: 5px;
+}
